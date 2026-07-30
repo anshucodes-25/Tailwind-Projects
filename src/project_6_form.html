@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact form</title>
+    <link rel="stylesheet" href="./output.css">
+</head>
+
+<body class="bg-gray-100 min-h-screen flex items-center justify-center">
+
+    <form class="w-full max-w-lg bg-white shadow-lg rounded-lg p-8">
+        <h1 class="text-2xl font-bold text-center mb-6">Contact Form</h1>
+
+        <div class="grid grid-cols-12 gap-4">
+            <input class="border rounded p-2 col-span-6 focus:outline-none focus:ring-2 focus:ring-blue-500" type="text"
+                name="firstName" placeholder="Enter First Name" required>
+
+            <input class="border rounded p-2 col-span-6 focus:outline-none focus:ring-2 focus:ring-blue-500" type="text"
+                name="lastName" placeholder="Enter Last Name" required>
+
+            <input class="border rounded p-2 col-span-12 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                type="email" name="email" placeholder="Enter Email" required>
+
+            <textarea class="border rounded p-2 col-span-12 focus:outline-none focus:ring-2 focus:ring-blue-500"
+                name="message" rows="7" placeholder="Enter Message" required></textarea>
+        </div>
+
+        <div class="flex justify-center mt-6">
+            <button type="submit"
+                class="bg-blue-500 hover:bg-blue-600 text-white px-8 py-3 rounded-lg text-lg font-semibold transition">
+                Submit
+            </button>
+        </div>
+    </form>
+
+</body>
+
+
+</html>
